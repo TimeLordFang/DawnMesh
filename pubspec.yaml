@@ -20,7 +20,7 @@ dependencies:
   pointycastle: ^4.0.0
   http: ^1.6.0
   livekit_client: ^2.13.2
-  flutter_webrtc: ^1.6.3
+  flutter_webrtc: ^1.7.0
   connectivity_plus: ^7.3.2
   flutter_secure_storage: ^11.2.0
   image_picker: ^1.2.4
